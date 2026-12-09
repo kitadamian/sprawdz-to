@@ -1,2 +1,2 @@
 # sprawdz-to
-Sprawdź to - Claude (8.12.26)
+Sprawdź To - Claude (8.12.26)
